@@ -1,6 +1,6 @@
 02.02.15 -- 9:47pm
 
-No lightbulbs, just slowly absorbing this MVC concept and the details involved in the setup.
+Power of the MVC
 
 ***
 02.01.15 -- 9:03pm
