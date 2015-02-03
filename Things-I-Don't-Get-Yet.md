@@ -1,7 +1,5 @@
 02.02.15 -- 9:48pm
 
-Don't fully understand the instructions for this assignment (in regards to the football app)
-The reading aspect is pretty straightforward :+1: 
 
 ***
 02.01.15 -- 9:10pm
