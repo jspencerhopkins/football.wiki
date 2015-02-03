@@ -1,6 +1,8 @@
 02.02.15 -- 9:21pm
 
-
+Reading assignments are straightforward (and helpful)
+I found the directions for the football app very confusing.
+You ask us to set up a home page and then create a URL /teams, but then hook that URL up to an action called #index?  I would think we would reserve #index for the homepage, no?
 
 ***
 02.01.15 -- 8:56pm
